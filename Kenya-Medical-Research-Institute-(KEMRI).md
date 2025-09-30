@@ -1,11 +1,22 @@
 
+<table style="margin: auto; border-collapse: collapse;">
+  <tr>
+    <td style="text-align: center; padding: 10px;">
+      <img src="https://github.com/user-attachments/assets/9f963b4b-d976-4386-9e0d-73b91d986e80" 
+           width="415" 
+           height="300" 
+           style="border: 2px solid #ccc; border-radius: 8px;" />
+    </td>
+  </tr>
+</table>
 
-<img width="415" height="300" alt="image" src="https://github.com/user-attachments/assets/9f963b4b-d976-4386-9e0d-73b91d986e80" />
-![alt](url)
+
 # **Research Assistant**
 ## **Kenya Medical Research Institute (KEMRI)**
 ## **African Cancer Genome Registry**
+
 ### **January 2024 – August 2024**
+
 ### Key Achievements:
 
 • Reported high accuracy in breast cancer data collection and entry, contributing to the integrity of the African cancer genome registry database.
